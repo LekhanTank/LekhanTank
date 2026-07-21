@@ -1,8 +1,4 @@
-- 👋 Hi, I’m @Yohohohohohohoho
-- 👀 I’m interested in ...game development 
-- 🌱 I’m currently learning ...Unity and blender 
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+
 
 <!---
 Yohohohohohohoho/Yohohohohohohoho is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
